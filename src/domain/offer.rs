@@ -33,6 +33,6 @@ pub const ENGINEER: Engineer = Engineer {
         "15+ years building cloud platforms in fintech and healthtech",
         "Built SSO with MFA on AWS Cognito, then migrated to Auth0 with no downtime",
         "Role-based access control across APIs and front ends",
-        "Node.js, NestJS, TypeScript, React, Python, Go",
+        "Node.js, NestJS, TypeScript, React, Python, Go, C#, .NET Core, Rust, Elixir",
     ],
 };
